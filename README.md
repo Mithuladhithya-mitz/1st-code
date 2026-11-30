@@ -1,1 +1,8 @@
-# 1st-code
+# 1st-c
+#include <stdio.h>
+
+int main(void) {
+    printf("Hello world");
+    return 0;
+}
+```
